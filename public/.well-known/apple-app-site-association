@@ -1,0 +1,21 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "5WYTS5Q8MH.com.yao.VideoVault"
+        ],
+        "components": [
+          {
+            "/": "/auth/tiktok/callback"
+          }
+        ]
+      }
+    ]
+  },
+  "webcredentials": {
+    "apps": [
+      "5WYTS5Q8MH.com.yao.VideoVault"
+    ]
+  }
+}
