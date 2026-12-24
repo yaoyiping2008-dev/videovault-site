@@ -8,6 +8,9 @@
         "components": [
           {
             "/": "/auth/tiktok/callback"
+          },
+          {
+            "/": "/auth/youtube/callback"
           }
         ]
       }
